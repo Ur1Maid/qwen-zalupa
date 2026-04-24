@@ -1,0 +1,10 @@
+@"
+.venv/
+venv/
+venv_wsl/
+__pycache__/
+*.pyc
+.idea/
+qwen-asr/
+*.gguf
+"@ | Set-Content .gitignore
